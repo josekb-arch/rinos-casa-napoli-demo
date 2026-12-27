@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RINOS Casa Napoli · Cocina italiana napolitana en Playa Diamante, Acapulco</title>
+<meta name="description" content="RINOS Casa Napoli: auténtica cocina italiana napolitana al horno de leña en Plaza Son Blau, Playa Diamante, Acapulco. Reservas, carta, horario y ubicación.">
+<meta name="theme-color" content="#0f2c56">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/azeret-mono-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/interior.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar__track">
+    <span>Playa Diamante · Acapulco</span><i>✦</i><span>Horno de leña</span><i>✦</i><span>Más de 10 años</span><i>✦</i><span>Cocina napolitana</span><i>✦</i>
+    <span aria-hidden="true">Playa Diamante · Acapulco</span><i aria-hidden="true">✦</i><span aria-hidden="true">Horno de leña</span><i aria-hidden="true">✦</i><span aria-hidden="true">Más de 10 años</span><i aria-hidden="true">✦</i><span aria-hidden="true">Cocina napolitana</span><i aria-hidden="true">✦</i>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio" aria-label="RINOS Casa Napoli, inicio">Rinos<span>·</span>Casa Napoli</a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="#casa">La casa</a>
+    <a href="#carta">La carta</a>
+    <a href="#espacio">El espacio</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#visitanos">Visítanos</a>
+  </nav>
+  <a class="ticket ticket--yellow nav__cta" href="https://resy.com/cities/acapulco-mexico/venues/restaurante-rinos-casa-napoli-acapulco" target="_blank" rel="noopener"><span>Reservar mesa</span></a>
+  <button class="nav__menuBtn ticket ticket--blue" id="menuBtn" aria-expanded="false" aria-controls="drawer"><span>Menú</span></button>
+</header>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav class="drawer__nav" aria-label="Móvil">
+    <a href="#casa">La casa</a>
+    <a href="#carta">La carta</a>
+    <a href="#espacio">El espacio</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#visitanos">Visítanos</a>
+    <a class="ticket ticket--yellow" href="https://wa.me/527444264530" target="_blank" rel="noopener"><span>WhatsApp</span></a>
+  </nav>
+</div>
+
+<main id="inicio">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__photo">
+    <img src="assets/interior.webp" alt="Trattoria napolitana con horno de leña" width="1280" height="720" fetchpriority="high">
+  </div>
+  <div class="awning" aria-hidden="true"></div>
+
+  <figure class="polaroid polaroid--hero1" data-depth="14">
+    <img src="assets/hero-pizza.webp" alt="Pizza margherita napolitana" width="1024" height="1024">
+    <figcaption class="script">Horno de leña</figcaption>
+  </figure>
+  <figure class="polaroid polaroid--hero2" data-depth="22">
+    <img src="assets/hero-pasta.webp" alt="Linguine ai vongole" width="1024" height="1024">
+  </figure>
+  <figure class="polaroid polaroid--hero3" data-depth="18">
+    <img src="assets/pizza-salmon.webp" alt="Pizza de salmón" width="1152" height="864">
+  </figure>
+
+  <div class="hero__badge plaque plaque--diamond">
+    <svg class="diamond-lines" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+      <polygon points="84,8 516,8 592,180 516,352 84,352 8,180" fill="none" stroke="#0f2c56" stroke-width="2.2"/>
+      <polygon points="96,20 504,20 574,180 504,340 96,340 26,180" fill="none" stroke="#0f2c56" stroke-width="1.1"/>
+      <circle cx="42" cy="180" r="4.5" fill="#0f2c56"/>
+      <circle cx="558" cy="180" r="4.5" fill="#0f2c56"/>
+    </svg>
+    <p class="plaque__eyebrow">Playa Diamante · Acapulco</p>
+    <h1>Rinos<br>Casa Napoli</h1>
+    <p class="plaque__foot">Cocina italiana napolitana · Horno de leña</p>
+  </div>
+
+  <div class="hero__note plaque plaque--blue">
+    <p>Auténtica cocina italiana napolitana al horno de leña en Plaza Son Blau, Playa Diamante. Más de 10 años en Acapulco.</p>
+    <a class="ticket ticket--yellow" href="#carta"><span>Ver la carta</span></a>
+  </div>
+
+  <div class="stamp stamp--hero" aria-hidden="true"><span>Napoli<br>★<br>Acapulco</span></div>
+</section>
+
+<!-- STRIP DE DATOS -->
+<section class="facts" aria-label="Datos del restaurante">
+  <div class="facts__row">
+    <div class="fact"><b>4.4 ★</b><span>Google · 393 reseñas</span></div>
+    <div class="fact"><b>4.5 ★</b><span>TripAdvisor · #51 de 663</span></div>
+    <div class="fact"><b>+10 años</b><span>En Acapulco</span></div>
+    <div class="fact"><b>$300–$700</b><span>MXN por persona</span></div>
+    <div class="fact"><b>2:00 p. m.</b><span>Abrimos todos los días</span></div>
+  </div>
+</section>
+
+<!-- LA CASA -->
+<section class="casa" id="casa">
+  <div class="casa__grid">
+    <div class="plaque plaque--blue casa__plaque reveal">
+      <h2 class="display">Ciao!</h2>
+      <p><strong>RINOS Casa Napoli</strong> es auténtica cocina italiana napolitana al horno de leña en Playa Diamante, Acapulco, con más de 10 años en la ciudad.</p>
+      <p>Pizzas al horno de leña, pastas como la lasaña boloñesa con bechamel y grana padano, platos fuertes y postres italianos como el tiramisú de Nutella, la panna cotta y las sfogliatelle.</p>
+      <p>Para disfrutar: patio al aire libre pet-friendly o salón interior con aire acondicionado, con estacionamiento gratuito en Plaza Son Blau.</p>
+      <p class="casa__sign script">Buon appetito!</p>
+    </div>
+    <div class="casa__media">
+      <figure class="polaroid polaroid--casa1 reveal" data-depth="10">
+        <img src="assets/horno.webp" alt="Pizza entrando al horno de leña" loading="lazy" width="864" height="1152">
+        <figcaption class="script">Directo del horno</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--casa2 reveal" data-depth="16">
+        <img src="assets/lasagna.webp" alt="Lasaña boloñesa" loading="lazy" width="1152" height="864">
+      </figure>
+      <div class="badge-oct reveal"><b>+10</b><span>años</span></div>
+    </div>
+  </div>
+  <div class="checker checker--light" aria-hidden="true"></div>
+</section>
+
+<!-- CARTA -->
+<section class="carta" id="carta">
+  <div class="carta__bg">
+    <img src="assets/pizza-salmon.webp" alt="" loading="lazy" width="1152" height="864">
+  </div>
+  <div class="checker checker--top" aria-hidden="true"></div>
+  <div class="carta__inner">
+    <div class="plaque plaque--cream carta__menu reveal">
+      <p class="plaque__eyebrow">Horno de leña · Pastas · Postres</p>
+      <h2 class="display">La carta</h2>
+      <div class="tabs" role="tablist" aria-label="Categorías de la carta" id="tabs">
+        <button class="tab is-active" role="tab" aria-selected="true" data-cat="pizzas">Pizzas</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="pastas">Pastas</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="fuertes">Fuertes</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="postres">Postres</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="bebidas">Bebidas</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="all">Todo</button>
+      </div>
+      <div class="menu" id="menuList">
+        <div class="menu__group" data-cat="pizzas"><h3 class="menu__cat">Pizzas al horno de leña</h3>
+          <div class="item"><b>Margherita</b></div>
+          <div class="item"><b>Napolitana Completa</b></div>
+          <div class="item"><b>Camarones con Pancetta</b></div>
+          <div class="item"><b>Pizza de Salmón</b></div>
+        </div>
+        <div class="menu__group" data-cat="pastas" hidden><h3 class="menu__cat">Pastas</h3>
+          <div class="item"><b>Lasaña Boloñesa</b><span>Capas de pasta fresca, boloñesa, bechamel y queso grana padano con toque de mantequilla.</span></div>
+          <div class="item"><b>Lasaña Blanca</b></div>
+          <div class="item"><b>Linguine ai Vongole</b></div>
+          <div class="item"><b>Tallarines con Salmón</b></div>
+          <div class="item"><b>Risotto</b></div>
+        </div>
+        <div class="menu__group" data-cat="fuertes" hidden><h3 class="menu__cat">Entradas y platos fuertes</h3>
+          <div class="item"><b>Polpetta</b><span>$310 MXN en Rappi</span></div>
+          <div class="item"><b>Melanzane Parmigiana</b></div>
+          <div class="item"><b>Salmón al Limón</b><span>Con papas y espárragos.</span></div>
+          <div class="item"><b>Rib Eye Angus</b><span>Con espárragos y papas chips.</span></div>
+        </div>
+        <div class="menu__group" data-cat="postres" hidden><h3 class="menu__cat">Postres</h3>
+          <div class="item"><b>Tiramisú de Nutella</b></div>
+          <div class="item"><b>Panna Cotta</b></div>
+          <div class="item"><b>Sfogliatelle</b></div>
+        </div>
+        <div class="menu__group" data-cat="bebidas" hidden><h3 class="menu__cat">Bebidas</h3>
+          <div class="item"><b>Vinos italianos</b></div>
+          <div class="item"><b>Clericot de la casa</b></div>
+          <div class="item"><b>Coctelería artesanal</b></div>
+        </div>
+      </div>
+      <p class="carta__note">Ticket promedio: <strong>$300 – $700 MXN</strong> por persona.</p>
+      <div class="carta__btns">
+        <a class="ticket ticket--navy" href="https://www.rappi.com.mx/restaurantes/1923740489-rinos-casa-napoli" target="_blank" rel="noopener"><span>Pedir por Rappi</span></a>
+        <a class="ticket ticket--yellow" href="https://wa.me/527444264530" target="_blank" rel="noopener"><span>Preguntar por WhatsApp</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATO: PIZZA & PASTA -->
+<section class="plate" aria-labelledby="plateTitle">
+  <div class="plate__disc" aria-hidden="true"></div>
+  <p class="plate__arc plate__arc--l" aria-hidden="true">Ciao! · Pizza &amp; Pasta ·</p>
+  <div class="plate__content">
+    <h2 class="display" id="plateTitle">Pizza<br>&amp; Pasta</h2>
+    <div class="plate__imgs">
+      <img class="plate__img plate__img--a" src="assets/hero-pizza.webp" alt="Pizza margherita" loading="lazy" width="1024" height="1024">
+      <img class="plate__img plate__img--b" src="assets/hero-pasta.webp" alt="Linguine ai vongole" loading="lazy" width="1024" height="1024">
+    </div>
+    <div class="plate__card plaque plaque--cream">
+      <h3 class="display">Napolitana<br>de corazón</h3>
+      <p>Pizzas al horno de leña y pastas de la tradición italiana, en Playa Diamante.</p>
+      <a class="ticket ticket--navy" href="#carta"><span>Ver la carta</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ESPACIO -->
+<section class="espacio" id="espacio">
+  <div class="checker checker--top checker--brown" aria-hidden="true"></div>
+  <div class="espacio__head">
+    <h2 class="display reveal">El espacio<br>&amp; servicios</h2>
+  </div>
+  <div class="tickets-row">
+    <article class="tk reveal"><p class="tk__step script">Patio</p><h3>Pet-friendly</h3><p>Patio al aire libre donde puedes venir con tu mascota.</p></article>
+    <article class="tk reveal"><p class="tk__step script">Interior</p><h3>Aire acondicionado</h3><p>Salón interior climatizado, con Wi-Fi para tus visitas.</p></article>
+    <article class="tk reveal"><p class="tk__step script">Llegada</p><h3>Estacionamiento</h3><p>Estacionamiento gratuito en Plaza Son Blau y acceso para silla de ruedas.</p></article>
+    <article class="tk reveal"><p class="tk__step script">Para llevar</p><h3>A domicilio</h3><p>Entrega sin contacto, pedidos desde el auto y pedidos por Rappi. Aceptamos tarjetas y efectivo.</p></article>
+  </div>
+</section>
+
+<!-- OPINIONES -->
+<section class="opin" id="opiniones">
+  <div class="opin__head">
+    <p class="script reveal">Lo que dicen las calificaciones</p>
+    <h2 class="display reveal">Opiniones</h2>
+  </div>
+  <div class="opin__grid">
+    <article class="score reveal">
+      <p class="score__stars" aria-hidden="true">★★★★★</p>
+      <p class="score__num">4.4</p>
+      <h3>Google</h3>
+      <p>393 reseñas</p>
+      <a class="ulink" href="https://www.google.com/maps/search/?api=1&query=RINOS+Casa+Napoli+Costera+de+las+Palmas+255+Acapulco" target="_blank" rel="noopener">Ver en Google Maps ↗</a>
+    </article>
+    <article class="score reveal">
+      <p class="score__stars" aria-hidden="true">★★★★★</p>
+      <p class="score__num">4.5</p>
+      <h3>TripAdvisor</h3>
+      <p>#51 de 663 restaurantes en Acapulco</p>
+    </article>
+    <figure class="polaroid polaroid--opin reveal">
+      <img src="assets/postres.webp" alt="Postres italianos: panna cotta, tiramisú y sfogliatelle" loading="lazy" width="1152" height="864">
+      <figcaption class="script">Dolci!</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- POR QUÉ / DESTACADOS -->
+<section class="porque">
+  <div class="porque__grid">
+    <div class="porque__photos">
+      <figure class="polaroid polaroid--pq1 reveal"><img src="assets/ribeye.webp" alt="Rib eye con espárragos y papas" loading="lazy" width="1152" height="864"></figure>
+      <figure class="polaroid polaroid--pq2 reveal"><img src="assets/vinos.webp" alt="Vinos en la mesa" loading="lazy" width="864" height="1152"></figure>
+      <figure class="polaroid polaroid--pq3 reveal"><img src="assets/patio.webp" alt="Patio al aire libre" loading="lazy" width="864" height="1152"></figure>
+    </div>
+    <div class="plaque plaque--cream porque__list reveal">
+      <h2 class="display">Lo que<br>encontrarás</h2>
+      <ul>
+        <li><b>Horno de leña</b><span>Pizzas napolitanas: Margherita, Napolitana Completa, Camarones con Pancetta y Pizza de Salmón.</span></li>
+        <li><b>Pastas</b><span>Lasaña boloñesa, lasaña blanca, linguine ai vongole, tallarines con salmón y risotto.</span></li>
+        <li><b>Más de 10 años</b><span>Auténtica cocina italiana napolitana en Playa Diamante, Acapulco.</span></li>
+        <li><b>Patio pet-friendly</b><span>Terraza al aire libre o salón interior con aire acondicionado.</span></li>
+        <li><b>Para llevar</b><span>Rappi, entrega sin contacto y pedidos desde el auto.</span></li>
+      </ul>
+      <a class="ticket ticket--yellow porque__cta" href="https://resy.com/cities/acapulco-mexico/venues/restaurante-rinos-casa-napoli-acapulco" target="_blank" rel="noopener"><span>Reservar mesa</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- VISITANOS -->
+<section class="visita" id="visitanos">
+  <div class="visita__photo">
+    <img src="assets/patio.webp" alt="Patio del restaurante" loading="lazy" width="864" height="1152">
+  </div>
+  <div class="checker checker--top" aria-hidden="true"></div>
+  <div class="visita__inner">
+    <div class="plaque plaque--blue visita__card reveal">
+      <p class="plaque__eyebrow">Ti aspettiamo</p>
+      <h2 class="display">Visítanos</h2>
+      <div class="visita__cols">
+        <div>
+          <h3>Horario</h3>
+          <p>Lunes a jueves<br>2:00 p. m. – 10:00 p. m.</p>
+          <p>Viernes a domingo<br>2:00 p. m. – 11:00 p. m.</p>
+        </div>
+        <div>
+          <h3>Dirección</h3>
+          <p>Costera de las Palmas 255, Local 8, Piso 0 · Plaza Son Blau, Playa Diamante, C.P. 39897, Acapulco de Juárez, Gro.</p>
+          <p class="muted">A un costado / detrás de La Isla.</p>
+          <a class="ulink" href="https://www.google.com/maps/search/?api=1&query=RINOS+Casa+Napoli+Costera+de+las+Palmas+255+Acapulco" target="_blank" rel="noopener">Cómo llegar ↗</a>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <p>Reservas<br><a class="ulink" href="tel:+527444673639">+52 744 467 3639</a></p>
+          <p>WhatsApp<br><a class="ulink" href="https://wa.me/527444264530" target="_blank" rel="noopener">+52 744 426 4530</a></p>
+        </div>
+      </div>
+      <div class="visita__btns">
+        <a class="ticket ticket--yellow" href="https://resy.com/cities/acapulco-mexico/venues/restaurante-rinos-casa-napoli-acapulco" target="_blank" rel="noopener"><span>Reservar en Resy</span></a>
+        <a class="ticket ticket--navy" href="https://reservandonos.com/lugar/restaurante-rinos-casa-napoli-acapulco/" target="_blank" rel="noopener"><span>Reservar en Reservándonos</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="checker checker--top checker--footer" aria-hidden="true"></div>
+  <div class="footer__grid">
+    <a class="brand brand--footer" href="#inicio">Rinos<span>·</span>
+Casa Napoli</a>
+    <div class="footer__cols">
+      <div>
+        <h3>Explora</h3>
+        <a href="#casa">La casa</a>
+        <a href="#carta">La carta</a>
+        <a href="#espacio">El espacio</a>
+        <a href="#opiniones">Opiniones</a>
+      </div>
+      <div>
+        <h3>Reservas</h3>
+        <a href="https://resy.com/cities/acapulco-mexico/venues/restaurante-rinos-casa-napoli-acapulco" target="_blank" rel="noopener">Resy</a>
+        <a href="https://reservandonos.com/lugar/restaurante-rinos-casa-napoli-acapulco/" target="_blank" rel="noopener">Reservándonos</a>
+        <a href="https://www.rappi.com.mx/restaurantes/1923740489-rinos-casa-napoli" target="_blank" rel="noopener">Rappi</a>
+        <a href="https://www.instagram.com/rinoscasanapoli/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Costera de las Palmas 255, Local 8, Piso 0<br>Plaza Son Blau, Playa Diamante<br>C.P. 39897, Acapulco de Juárez, Gro.</p>
+        <a href="tel:+527444673639">T: +52 744 467 3639</a>
+        <a href="https://wa.me/527444264530" target="_blank" rel="noopener">WhatsApp: +52 744 426 4530</a>
+      </div>
+    </div>
+    <figure class="polaroid polaroid--footer">
+      <img src="assets/hero-tiramisu.webp" alt="Tiramisú" loading="lazy" width="1024" height="1024">
+    </figure>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="year">2026</span> RINOS Casa Napoli · Demo de sitio web</span>
+    <span>Lun–Jue 2:00–10:00 p. m. · Vie–Dom 2:00–11:00 p. m.</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
